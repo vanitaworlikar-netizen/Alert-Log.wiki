@@ -1,8 +1,7 @@
 **Alter Log**
 ***
 
-
-What is Alter Log ?
+[text](url)What is Alter Log ?
 
 The alert log records all important database activities such as startup, shutdown, and errors.
 
