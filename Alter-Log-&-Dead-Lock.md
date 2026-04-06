@@ -9,16 +9,27 @@ It helps us understand what is happening in the database and identify problems.
 
 Whatever happens in the database is recorded in the alert log, and it can be viewed using tools like ADRCI.
 
-<img width="780" height="524" alt="image" src="https://github.com/user-attachments/assets/3a7437cb-dcb3-4e9e-8628-f5496661b6d4" />
-
-<img width="786" height="522" alt="image" src="https://github.com/user-attachments/assets/8823cdfe-13b7-46f2-8fad-4fc8a2c462e2" />
-
 ***
 
-What is the Contents of Alert Log ?
+**What is the Contents of Alert Log ?**
 
 * Database startup and shutdown details
 * Tablespace changes, including ADD, DROP, and datafile modifications
 * Redo log switch and archivelog details
 * Error messages and numbers (ORA- errors) and checkpoint messages
-* Background process messages (like SMON, PMON, DBWR, LGWR)
+* Background process messages (SMON, PMON, DBWR, LGWR)
+
+***
+ADRCI (Automatic Diagnostic Repository Command Interpreter) is tool
+
+How to start Alert log ?
+
+<img width="780" height="524" alt="image" src="https://github.com/user-attachments/assets/3a7437cb-dcb3-4e9e-8628-f5496661b6d4" />
+
+<img width="786" height="522" alt="image" src="https://github.com/user-attachments/assets/8823cdfe-13b7-46f2-8fad-4fc8a2c462e2" />
+
+***
+**The adrci show home command displays the locations of all ADRCI database homes, which are directories where Oracle stores diagnostic files for databases, listeners, and ASM instances.**
+
+<img width="724" height="113" alt="image" src="https://github.com/user-attachments/assets/b20714a1-122d-472a-8d6a-a3a65ccd4c32" />
+
