@@ -33,3 +33,11 @@ Whatever happens in the database is recorded in the alert log, and it can be vie
 
 <img width="724" height="113" alt="image" src="https://github.com/user-attachments/assets/b20714a1-122d-472a-8d6a-a3a65ccd4c32" />
 
+***
+
+The adrci show alert command lets DBAs select an ADR home and view its alert log, which records important database and listener activities, errors, and events for monitoring and troubleshooting.
+
+<img width="797" height="518" alt="image" src="https://github.com/user-attachments/assets/89359e45-90c2-41fa-b739-fadb5e1a1e18" />
+
+<img width="753" height="520" alt="image" src="https://github.com/user-attachments/assets/77c752d4-8005-4327-b3af-397626f759f5" />
+
