@@ -20,9 +20,9 @@ Whatever happens in the database is recorded in the alert log, and it can be vie
 * Background process messages (SMON, PMON, DBWR, LGWR)
 
 ***
-ADRCI (Automatic Diagnostic Repository Command Interpreter) is tool
+**ADRCI (Automatic Diagnostic Repository Command Interpreter) is tool**
 
-How to start Alert log ?
+**How to start Alert log ?**
 
 <img width="780" height="524" alt="image" src="https://github.com/user-attachments/assets/3a7437cb-dcb3-4e9e-8628-f5496661b6d4" />
 
