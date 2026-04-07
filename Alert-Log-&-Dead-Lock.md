@@ -46,3 +46,11 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 **We can display all database incidents using the ADRCI command ‘show incident’, which provides details of critical errors for troubleshooting.**
 
 <img width="759" height="520" alt="image" src="https://github.com/user-attachments/assets/5c3f1d13-103a-47f6-8a70-8ec73246ac4b" />
+
+***
+**Normally, the Oracle alert log is located in the ADR trace directory under**
+
+<img width="726" height="422" alt="image" src="https://github.com/user-attachments/assets/40aa8c4b-9f58-47b6-8e43-178402d25ad3" />
+
+
+
