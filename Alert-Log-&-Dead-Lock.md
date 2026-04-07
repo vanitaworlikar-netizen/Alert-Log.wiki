@@ -64,7 +64,7 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 
 **tail -10f alert_prod.log shows the last 10 lines of the database alert log in real-time, letting DBAs monitor recent events, errors, and background processes for immediate troubleshooting.**
 
-<img width="724" height="220" alt="image" src="https://github.com/user-attachments/assets/65d4b88a-599e-4e81-be5f-021a16c19c2e" />
+<img width="730" height="351" alt="image" src="https://github.com/user-attachments/assets/f20c6d13-e69e-4d33-a12a-1e7c6fe98578" />
 
 ***
 
