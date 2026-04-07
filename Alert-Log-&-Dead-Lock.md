@@ -59,3 +59,11 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 **2. A trace file, also called an error dump file, is created when a database process encounters an error or abnormal condition, storing detailed diagnostic information**
 
 **3. The alert log is prepared by the database background processes, server, user actions, and system events, recording all important events, errors.**
+
+***
+
+**tail -10f alert_prod.log shows the last 10 lines of the database alert log in real-time, letting DBAs monitor recent events, errors, and background processes for immediate troubleshooting.**
+
+<img width="724" height="220" alt="image" src="https://github.com/user-attachments/assets/65d4b88a-599e-4e81-be5f-021a16c19c2e" />
+
+
