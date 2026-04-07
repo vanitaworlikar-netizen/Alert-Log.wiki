@@ -66,4 +66,8 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 
 <img width="724" height="220" alt="image" src="https://github.com/user-attachments/assets/65d4b88a-599e-4e81-be5f-021a16c19c2e" />
 
+***
 
+**We can manually switch redo log files using **alter system switch logfile;** to force the database to start a new redo log, ensuring continuous logging and archiving**
+
+<img width="739" height="177" alt="image" src="https://github.com/user-attachments/assets/3353f745-3f93-460e-87a4-f050667e2e5a" />
