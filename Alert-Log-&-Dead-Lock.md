@@ -41,3 +41,8 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 
 <img width="753" height="520" alt="image" src="https://github.com/user-attachments/assets/77c752d4-8005-4327-b3af-397626f759f5" />
 
+***
+
+**We can display all database incidents using the ADRCI command ‘show incident’, which provides details of critical errors for troubleshooting.**
+
+<img width="759" height="520" alt="image" src="https://github.com/user-attachments/assets/5c3f1d13-103a-47f6-8a70-8ec73246ac4b" />
