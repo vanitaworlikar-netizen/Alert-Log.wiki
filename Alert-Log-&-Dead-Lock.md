@@ -59,7 +59,6 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 **2. A trace file, also called an error dump file, is created when a database process encounters an error or abnormal condition, storing detailed diagnostic information**
 
 **3. The alert log is prepared by the database background processes, server, user actions, and system events, recording all important events, errors.**
-
 ***
 
 **tail -10f alert_prod.log shows the last 10 lines of the database alert log in real-time, letting DBAs monitor recent events, errors, and background processes for immediate troubleshooting.**
@@ -71,3 +70,8 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 **We can manually switch redo log files using **alter system switch logfile;** to force the database to start a new redo log, ensuring continuous logging and archiving**
 
 <img width="739" height="177" alt="image" src="https://github.com/user-attachments/assets/3353f745-3f93-460e-87a4-f050667e2e5a" />
+
+***
+
+**If the database is running but the alert log is deleted, Oracle will create a new one automatically. The old log and its history are lost permanently, and only new events will be recorded. To keep history, it is best to back up or archive alert logs regularly.**
+
