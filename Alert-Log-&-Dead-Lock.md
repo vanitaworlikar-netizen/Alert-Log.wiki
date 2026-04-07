@@ -1,7 +1,7 @@
-**Alter Log**
+**Alert Log**
 ***
 
-**What is Alter Log ?**
+**What is Alert Log ?**
 
 The alert log records all important database activities such as startup, shutdown, and errors.
 
