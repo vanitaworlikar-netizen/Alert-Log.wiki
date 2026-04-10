@@ -82,3 +82,5 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 
 <img width="1366" height="148" alt="image" src="https://github.com/user-attachments/assets/baebced6-7c5c-4915-9352-422a9ed9c71d" />
 
+<img width="1344" height="311" alt="image" src="https://github.com/user-attachments/assets/fff783ae-d231-41f7-b112-56efef792aad" />
+
