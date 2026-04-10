@@ -75,3 +75,6 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 
 **If the database is running but the alert log is deleted, Oracle will create a new one automatically. The old log and its history are lost permanently, and only new events will be recorded. To keep history, it is best to back up or archive alert logs regularly.**
 
+**Dead Lock**
+
+***
