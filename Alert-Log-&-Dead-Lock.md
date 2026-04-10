@@ -78,3 +78,7 @@ The adrci "show alert" command lets DBAs select an ADR home and view its alert l
 **Dead Lock**
 
 ***
+<img width="1331" height="151" alt="image" src="https://github.com/user-attachments/assets/04e50e4c-3084-44cf-9e17-19c4b4906db3" />
+
+<img width="1366" height="148" alt="image" src="https://github.com/user-attachments/assets/baebced6-7c5c-4915-9352-422a9ed9c71d" />
+
